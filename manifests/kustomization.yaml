@@ -13,3 +13,7 @@ configMapGenerator:
   - name: wp-config-template
     files:
       - wp-config.php
+  
+images:
+  - name: 604175034089.dkr.ecr.us-east-1.amazonaws.com/clixx-repository
+    newTag: clixx-image-latest
