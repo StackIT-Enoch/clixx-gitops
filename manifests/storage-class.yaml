@@ -9,6 +9,6 @@ reclaimPolicy: Retain # default value is Delete
 volumeBindingMode: Immediate 
 parameters:
   provisioningMode: efs-ap
-  fileSystemId: fs-03dedd5c3b5d19164
+  fileSystemId: fs-00145cfb2f9d3591d
   directoryPerms: "0755"
   basePath: "/clixx-prod"

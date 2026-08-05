@@ -19,7 +19,7 @@ pipeline {
         AWS_REGION       = 'us-east-1'
         AWS_PROFILE      = 'stackprog-dev'   // assumes role/Engineer in the dev account via EC2 instance metadata, see ~/.aws/config 
         ECR_REGISTRY     = '604175034089.dkr.ecr.us-east-1.amazonaws.com/clixx-repository'
-        EC2_INSTANCE_IDS = 'i-01bb6071c79547823 i-01b8425cc15f16bfa i-08bdb4fcce6d59f9c'
+        EC2_INSTANCE_IDS = 'i-036e550cf48a99576 i-0e38df3a8d9c160b4 i-0579ec2e43e6e2e62'
         RDS_INSTANCE_ID  = 'k8s-clixx-db'
         CP_USER          = 'ubuntu'
         CP_TAG_NAME      = 'k8control'   
